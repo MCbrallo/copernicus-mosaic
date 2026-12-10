@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1B2026">
+<title>Copernicus Mosaic</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 188 188"%3E%3Crect x="60.6" y="0.7" width="10.7" height="10.7" rx="1.5" fill="%23E6EBEE"/%3E%3Crect x="72.7" y="0.7" width="10.7" height="10.7" rx="1.5" fill="%232A6B90"/%3E%3Crect x="84.7" y="0.7" width="10.7" height="10.7" rx="1.5" fill="%23173E5E"/%3E%3Crect x="96.7" y="0.7" width="10.7" height="10.7" rx="1.5" fill="%2328678A"/%3E%3Crect x="108.7" y="0.7" width="10.7" height="10.7" rx="1.5" fill="%23D2D7DA"/%3E%3Crect x="36.6" y="12.7" width="10.7" height="10.7" rx="1.5" fill="%235E844B"/%3E%3Crect x="48.6" y="12.7" width="10.7" height="10.7" rx="1.5" fill="%23F2F8FB"/%3E%3Crect x="60.6" y="12.7" width="10.7" height="10.7" rx="1.5" fill="%23F3F9FC"/%3E%3Crect x="72.7" y="12.7" width="10.7" height="10.7" rx="1.5" fill="%23F2F7FA"/%3E%3Crect x="84.7" y="12.7" width="10.7" height="10.7" rx="1.5" fill="%232B6E94"/%3E%3Crect x="96.7" y="12.7" width="10.7" height="10.7" rx="1.5" fill="%23173F5F"/%3E%3Crect x="108.7" y="12.7" width="10.7" height="10.7" rx="1.5" fill="%2329688B"/%3E%3Crect x="120.7" y="12.7" width="10.7" height="10.7" rx="1.5" fill="%23D5DADD"/%3E%3Crect x="132.7" y="12.7" width="10.7" height="10.7" rx="1.5" fill="%234E6E3F"/%3E%3Crect x="24.6" y="24.6" width="10.7" height="10.7" rx="1.5" fill="%235F864C"/%3E%3Crect x="36.6" y="24.6" width="10.7" height="10.7" rx="1.5" fill="%23628A4E"/%3E%3Crect x="48.6" y="24.6" width="10.7" height="10.7" rx="1.5" fill="%232D739B"/%3E%3Crect x="60.6" y="24.6" width="10.7" height="10.7" rx="1.5" fill="%23F8FEFF"/%3E%3Crect x="72.7" y="24.6" width="10.7" height="10.7" rx="1.5" fill="%232D7299"/%3E%3Crect x="84.7" y="24.6" width="10.7" height="10.7" rx="1.5" fill="%231D517A"/%3E%3Crect x="96.7" y="24.6" width="10.7" height="10.7" rx="1.5" fill="%23ECF1F4"/%3E%3Crect x="108.7" y="24.6" width="10.7" height="10.7" rx="1.5" fill="%23E5EAED"/%3E%3Crect x="120.7" y="24.6" width="10.7" height="10.7" rx="1.5" fill="%23577B46"/%3E%3Crect x="132.7" y="24.6" width="10.7" height="10.7" rx="1.5" fill="%23527442"/%3E%3Crect x="144.7" y="24.6" width="10.7" height="10.7" rx="1.5" fill="%234C6B3D"/%3E%3Crect x="12.7" y="36.6" width="10.7" height="10.7" rx="1.5" fill="%235D834B"/%3E%3Crect x="24.6" y="36.6" width="10.7" height="10.7" rx="1.5" fill="%2362894E"/%3E%3Crect x="36.6" y="36.6" width="10.7" height="10.7" rx="1.5" fill="%232E749B"/%3E%3Crect x="48.6" y="36.6" width="10.7" height="10.7" rx="1.5" fill="%231E547E"/%3E%3Crect x="60.6" y="36.6" width="10.7" height="10.7" rx="1.5" fill="%231E547E"/%3E%3Crect x="72.7" y="36.6" width="10.7" height="10.7" rx="1.5" fill="%231E537C"/%3E%3Crect x="84.7" y="36.6" width="10.7" height="10.7" rx="1.5" fill="%232C7097"/%3E%3Crect x="96.7" y="36.6" width="10.7" height="10.7" rx="1.5" fill="%235E854C"/%3E%3Crect x="108.7" y="36.6" width="10.7" height="10.7" rx="1.5" fill="%235B8149"/%3E%3Crect x="120.7" y="36.6" width="10.7" height="10.7" rx="1.5" fill="%23587C47"/%3E%3Crect x="132.7" y="36.6" width="10.7" height="10.7" rx="1.5" fill="%23547643"/%3E%3Crect x="144.7" y="36.6" width="10.7" height="10.7" rx="1.5" fill="%234E6E3F"/%3E%3Crect x="156.7" y="36.6" width="10.7" height="10.7" rx="1.5" fill="%23466238"/%3E%3Crect x="12.7" y="48.6" width="10.7" height="10.7" rx="1.5" fill="%232C6F95"/%3E%3Crect x="24.6" y="48.6" width="10.7" height="10.7" rx="1.5" fill="%23184365"/%3E%3Crect x="36.6" y="48.6" width="10.7" height="10.7" rx="1.5" fill="%231E547E"/%3E%3Crect x="48.6" y="48.6" width="10.7" height="10.7" rx="1.5" fill="%231E547E"/%3E%3Crect x="60.6" y="48.6" width="10.7" height="10.7" rx="1.5" fill="%231E547D"/%3E%3Crect x="72.7" y="48.6" width="10.7" height="10.7" rx="1.5" fill="%232D7299"/%3E%3Crect x="84.7" y="48.6" width="10.7" height="10.7" rx="1.5" fill="%2360874D"/%3E%3Crect x="96.7" y="48.6" width="10.7" height="10.7" rx="1.5" fill="%235E844B"/%3E%3Crect x="108.7" y="48.6" width="10.7" height="10.7" rx="1.5" fill="%235B8049"/%3E%3Crect x="120.7" y="48.6" width="10.7" height="10.7" rx="1.5" fill="%23587C46"/%3E%3Crect x="132.7" y="48.6" width="10.7" height="10.7" rx="1.5" fill="%23547643"/%3E%3Crect x="144.7" y="48.6" width="10.7" height="10.7" rx="1.5" fill="%234F6F3F"/%3E%3Crect x="156.7" y="48.6" width="10.7" height="10.7" rx="1.5" fill="%2348663A"/%3E%3Crect x="0.7" y="60.6" width="10.7" height="10.7" rx="1.5" fill="%2329688C"/%3E%3Crect x="12.7" y="60.6" width="10.7" height="10.7" rx="1.5" fill="%23184163"/%3E%3Crect x="24.6" y="60.6" width="10.7" height="10.7" rx="1.5" fill="%231E537B"/%3E%3Crect x="36.6" y="60.6" width="10.7" height="10.7" rx="1.5" fill="%231E537D"/%3E%3Crect x="48.6" y="60.6" width="10.7" height="10.7" rx="1.5" fill="%231E537D"/%3E%3Crect x="60.6" y="60.6" width="10.7" height="10.7" rx="1.5" fill="%231E537C"/%3E%3Crect x="72.7" y="60.6" width="10.7" height="10.7" rx="1.5" fill="%23959A5D"/%3E%3Crect x="84.7" y="60.6" width="10.7" height="10.7" rx="1.5" fill="%2392985C"/%3E%3Crect x="96.7" y="60.6" width="10.7" height="10.7" rx="1.5" fill="%232B6C91"/%3E%3Crect x="108.7" y="60.6" width="10.7" height="10.7" rx="1.5" fill="%238B9057"/%3E%3Crect x="120.7" y="60.6" width="10.7" height="10.7" rx="1.5" fill="%23868B54"/%3E%3Crect x="132.7" y="60.6" width="10.7" height="10.7" rx="1.5" fill="%23C1A16F"/%3E%3Crect x="144.7" y="60.6" width="10.7" height="10.7" rx="1.5" fill="%23B69869"/%3E%3Crect x="156.7" y="60.6" width="10.7" height="10.7" rx="1.5" fill="%2348663A"/%3E%3Crect x="168.7" y="60.6" width="10.7" height="10.7" rx="1.5" fill="%23415C34"/%3E%3Crect x="0.7" y="72.7" width="10.7" height="10.7" rx="1.5" fill="%2329688C"/%3E%3Crect x="12.7" y="72.7" width="10.7" height="10.7" rx="1.5" fill="%23174061"/%3E%3Crect x="24.6" y="72.7" width="10.7" height="10.7" rx="1.5" fill="%231D517A"/%3E%3Crect x="36.6" y="72.7" width="10.7" height="10.7" rx="1.5" fill="%231E527B"/%3E%3Crect x="48.6" y="72.7" width="10.7" height="10.7" rx="1.5" fill="%231D527B"/%3E%3Crect x="60.6" y="72.7" width="10.7" height="10.7" rx="1.5" fill="%231D517A"/%3E%3Crect x="72.7" y="72.7" width="10.7" height="10.7" rx="1.5" fill="%23DDB880"/%3E%3Crect x="84.7" y="72.7" width="10.7" height="10.7" rx="1.5" fill="%235D844B"/%3E%3Crect x="96.7" y="72.7" width="10.7" height="10.7" rx="1.5" fill="%23D4B17A"/%3E%3Crect x="108.7" y="72.7" width="10.7" height="10.7" rx="1.5" fill="%23CEAC77"/%3E%3Crect x="120.7" y="72.7" width="10.7" height="10.7" rx="1.5" fill="%23C7A673"/%3E%3Crect x="132.7" y="72.7" width="10.7" height="10.7" rx="1.5" fill="%23BE9E6D"/%3E%3Crect x="144.7" y="72.7" width="10.7" height="10.7" rx="1.5" fill="%23B39567"/%3E%3Crect x="156.7" y="72.7" width="10.7" height="10.7" rx="1.5" fill="%2321536F"/%3E%3Crect x="168.7" y="72.7" width="10.7" height="10.7" rx="1.5" fill="%231E4C66"/%3E%3Crect x="0.7" y="84.7" width="10.7" height="10.7" rx="1.5" fill="%233C673E"/%3E%3Crect x="12.7" y="84.7" width="10.7" height="10.7" rx="1.5" fill="%23173F5F"/%3E%3Crect x="24.6" y="84.7" width="10.7" height="10.7" rx="1.5" fill="%231D5077"/%3E%3Crect x="36.6" y="84.7" width="10.7" height="10.7" rx="1.5" fill="%231D5078"/%3E%3Crect x="48.6" y="84.7" width="10.7" height="10.7" rx="1.5" fill="%231D5078"/%3E%3Crect x="60.6" y="84.7" width="10.7" height="10.7" rx="1.5" fill="%23DBB77E"/%3E%3Crect x="72.7" y="84.7" width="10.7" height="10.7" rx="1.5" fill="%23D8B47D"/%3E%3Crect x="84.7" y="84.7" width="10.7" height="10.7" rx="1.5" fill="%23D4B17B"/%3E%3Crect x="96.7" y="84.7" width="10.7" height="10.7" rx="1.5" fill="%23CFAD78"/%3E%3Crect x="108.7" y="84.7" width="10.7" height="10.7" rx="1.5" fill="%23C9A874"/%3E%3Crect x="120.7" y="84.7" width="10.7" height="10.7" rx="1.5" fill="%23C2A270"/%3E%3Crect x="132.7" y="84.7" width="10.7" height="10.7" rx="1.5" fill="%23B99A6B"/%3E%3Crect x="144.7" y="84.7" width="10.7" height="10.7" rx="1.5" fill="%23AE9165"/%3E%3Crect x="156.7" y="84.7" width="10.7" height="10.7" rx="1.5" fill="%2320516C"/%3E%3Crect x="168.7" y="84.7" width="10.7" height="10.7" rx="1.5" fill="%231E4C66"/%3E%3Crect x="0.7" y="96.7" width="10.7" height="10.7" rx="1.5" fill="%233A633C"/%3E%3Crect x="12.7" y="96.7" width="10.7" height="10.7" rx="1.5" fill="%2329698C"/%3E%3Crect x="24.6" y="96.7" width="10.7" height="10.7" rx="1.5" fill="%231C4D74"/%3E%3Crect x="36.6" y="96.7" width="10.7" height="10.7" rx="1.5" fill="%231C4E75"/%3E%3Crect x="48.6" y="96.7" width="10.7" height="10.7" rx="1.5" fill="%231C4E75"/%3E%3Crect x="60.6" y="96.7" width="10.7" height="10.7" rx="1.5" fill="%23D5B27B"/%3E%3Crect x="72.7" y="96.7" width="10.7" height="10.7" rx="1.5" fill="%23D2AF79"/%3E%3Crect x="84.7" y="96.7" width="10.7" height="10.7" rx="1.5" fill="%23CEAC77"/%3E%3Crect x="96.7" y="96.7" width="10.7" height="10.7" rx="1.5" fill="%23C9A874"/%3E%3Crect x="108.7" y="96.7" width="10.7" height="10.7" rx="1.5" fill="%23C3A371"/%3E%3Crect x="120.7" y="96.7" width="10.7" height="10.7" rx="1.5" fill="%23BC9D6C"/%3E%3Crect x="132.7" y="96.7" width="10.7" height="10.7" rx="1.5" fill="%23958354"/%3E%3Crect x="144.7" y="96.7" width="10.7" height="10.7" rx="1.5" fill="%238C7B4F"/%3E%3Crect x="156.7" y="96.7" width="10.7" height="10.7" rx="1.5" fill="%23102D45"/%3E%3Crect x="168.7" y="96.7" width="10.7" height="10.7" rx="1.5" fill="%23102C43"/%3E%3Crect x="0.7" y="108.7" width="10.7" height="10.7" rx="1.5" fill="%23375E38"/%3E%3Crect x="12.7" y="108.7" width="10.7" height="10.7" rx="1.5" fill="%233B643C"/%3E%3Crect x="24.6" y="108.7" width="10.7" height="10.7" rx="1.5" fill="%231B4B70"/%3E%3Crect x="36.6" y="108.7" width="10.7" height="10.7" rx="1.5" fill="%231B4B71"/%3E%3Crect x="48.6" y="108.7" width="10.7" height="10.7" rx="1.5" fill="%231B4B71"/%3E%3Crect x="60.6" y="108.7" width="10.7" height="10.7" rx="1.5" fill="%23AC9660"/%3E%3Crect x="72.7" y="108.7" width="10.7" height="10.7" rx="1.5" fill="%23AA945F"/%3E%3Crect x="84.7" y="108.7" width="10.7" height="10.7" rx="1.5" fill="%23A6915D"/%3E%3Crect x="96.7" y="108.7" width="10.7" height="10.7" rx="1.5" fill="%23A28E5B"/%3E%3Crect x="108.7" y="108.7" width="10.7" height="10.7" rx="1.5" fill="%23375E39"/%3E%3Crect x="120.7" y="108.7" width="10.7" height="10.7" rx="1.5" fill="%23355B36"/%3E%3Crect x="132.7" y="108.7" width="10.7" height="10.7" rx="1.5" fill="%23325634"/%3E%3Crect x="144.7" y="108.7" width="10.7" height="10.7" rx="1.5" fill="%232F5030"/%3E%3Crect x="156.7" y="108.7" width="10.7" height="10.7" rx="1.5" fill="%23102C43"/%3E%3Crect x="168.7" y="108.7" width="10.7" height="10.7" rx="1.5" fill="%23102C43"/%3E%3Crect x="12.7" y="120.7" width="10.7" height="10.7" rx="1.5" fill="%23375F39"/%3E%3Crect x="24.6" y="120.7" width="10.7" height="10.7" rx="1.5" fill="%2339623B"/%3E%3Crect x="36.6" y="120.7" width="10.7" height="10.7" rx="1.5" fill="%231A486C"/%3E%3Crect x="48.6" y="120.7" width="10.7" height="10.7" rx="1.5" fill="%231A486C"/%3E%3Crect x="60.6" y="120.7" width="10.7" height="10.7" rx="1.5" fill="%231A486C"/%3E%3Crect x="72.7" y="120.7" width="10.7" height="10.7" rx="1.5" fill="%23266283"/%3E%3Crect x="84.7" y="120.7" width="10.7" height="10.7" rx="1.5" fill="%23266081"/%3E%3Crect x="96.7" y="120.7" width="10.7" height="10.7" rx="1.5" fill="%23365D38"/%3E%3Crect x="108.7" y="120.7" width="10.7" height="10.7" rx="1.5" fill="%23345A36"/%3E%3Crect x="120.7" y="120.7" width="10.7" height="10.7" rx="1.5" fill="%23325634"/%3E%3Crect x="132.7" y="120.7" width="10.7" height="10.7" rx="1.5" fill="%232F5231"/%3E%3Crect x="144.7" y="120.7" width="10.7" height="10.7" rx="1.5" fill="%231E4C66"/%3E%3Crect x="156.7" y="120.7" width="10.7" height="10.7" rx="1.5" fill="%23102C43"/%3E%3Crect x="12.7" y="132.7" width="10.7" height="10.7" rx="1.5" fill="%23677441"/%3E%3Crect x="24.6" y="132.7" width="10.7" height="10.7" rx="1.5" fill="%236D7B45"/%3E%3Crect x="36.6" y="132.7" width="10.7" height="10.7" rx="1.5" fill="%23143753"/%3E%3Crect x="48.6" y="132.7" width="10.7" height="10.7" rx="1.5" fill="%23194567"/%3E%3Crect x="60.6" y="132.7" width="10.7" height="10.7" rx="1.5" fill="%23194466"/%3E%3Crect x="72.7" y="132.7" width="10.7" height="10.7" rx="1.5" fill="%23184365"/%3E%3Crect x="84.7" y="132.7" width="10.7" height="10.7" rx="1.5" fill="%23184263"/%3E%3Crect x="96.7" y="132.7" width="10.7" height="10.7" rx="1.5" fill="%23235877"/%3E%3Crect x="108.7" y="132.7" width="10.7" height="10.7" rx="1.5" fill="%23325533"/%3E%3Crect x="120.7" y="132.7" width="10.7" height="10.7" rx="1.5" fill="%232F5131"/%3E%3Crect x="132.7" y="132.7" width="10.7" height="10.7" rx="1.5" fill="%235A6539"/%3E%3Crect x="144.7" y="132.7" width="10.7" height="10.7" rx="1.5" fill="%231E4C66"/%3E%3Crect x="156.7" y="132.7" width="10.7" height="10.7" rx="1.5" fill="%23102C43"/%3E%3Crect x="24.6" y="144.7" width="10.7" height="10.7" rx="1.5" fill="%2348653A"/%3E%3Crect x="36.6" y="144.7" width="10.7" height="10.7" rx="1.5" fill="%2313334D"/%3E%3Crect x="48.6" y="144.7" width="10.7" height="10.7" rx="1.5" fill="%2313344E"/%3E%3Crect x="60.6" y="144.7" width="10.7" height="10.7" rx="1.5" fill="%23174060"/%3E%3Crect x="72.7" y="144.7" width="10.7" height="10.7" rx="1.5" fill="%23173F5F"/%3E%3Crect x="84.7" y="144.7" width="10.7" height="10.7" rx="1.5" fill="%23163E5C"/%3E%3Crect x="96.7" y="144.7" width="10.7" height="10.7" rx="1.5" fill="%2320536F"/%3E%3Crect x="108.7" y="144.7" width="10.7" height="10.7" rx="1.5" fill="%235D6A3B"/%3E%3Crect x="120.7" y="144.7" width="10.7" height="10.7" rx="1.5" fill="%235A6538"/%3E%3Crect x="132.7" y="144.7" width="10.7" height="10.7" rx="1.5" fill="%231E4C66"/%3E%3Crect x="144.7" y="144.7" width="10.7" height="10.7" rx="1.5" fill="%231E4C66"/%3E%3Crect x="36.6" y="156.7" width="10.7" height="10.7" rx="1.5" fill="%23102D44"/%3E%3Crect x="48.6" y="156.7" width="10.7" height="10.7" rx="1.5" fill="%23112F47"/%3E%3Crect x="60.6" y="156.7" width="10.7" height="10.7" rx="1.5" fill="%23112F47"/%3E%3Crect x="72.7" y="156.7" width="10.7" height="10.7" rx="1.5" fill="%23112F47"/%3E%3Crect x="84.7" y="156.7" width="10.7" height="10.7" rx="1.5" fill="%23112D45"/%3E%3Crect x="96.7" y="156.7" width="10.7" height="10.7" rx="1.5" fill="%23102C43"/%3E%3Crect x="108.7" y="156.7" width="10.7" height="10.7" rx="1.5" fill="%238D7652"/%3E%3Crect x="120.7" y="156.7" width="10.7" height="10.7" rx="1.5" fill="%23415C34"/%3E%3Crect x="132.7" y="156.7" width="10.7" height="10.7" rx="1.5" fill="%23102C43"/%3E%3Crect x="60.6" y="168.7" width="10.7" height="10.7" rx="1.5" fill="%23102C43"/%3E%3Crect x="72.7" y="168.7" width="10.7" height="10.7" rx="1.5" fill="%23102C43"/%3E%3Crect x="84.7" y="168.7" width="10.7" height="10.7" rx="1.5" fill="%23102C43"/%3E%3Crect x="96.7" y="168.7" width="10.7" height="10.7" rx="1.5" fill="%23102C43"/%3E%3Crect x="108.7" y="168.7" width="10.7" height="10.7" rx="1.5" fill="%23102C43"/%3E%3C/svg%3E">
+<meta name="description" content="Rebuild any photo from tens of thousands of real Sentinel-2 views of Earth. No tile is used twice.">
+<link rel="canonical" href="https://copernicus-mosaic.netlify.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Copernicus Mosaic">
+<meta property="og:title" content="Copernicus Mosaic">
+<meta property="og:description" content="Rebuild any photo from tens of thousands of real Sentinel-2 views of Earth. No tile is used twice.">
+<meta property="og:url" content="https://copernicus-mosaic.netlify.app/">
+<meta property="og:image" content="https://copernicus-mosaic.netlify.app/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A portrait of Nicolaus Copernicus rebuilt from satellite views of Earth">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://huggingface.co" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<style>/*@include styles/app.css*/</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="emblem" viewBox="-4 -30 140 166"><rect x="36.6" y="0.7" width="10.7" height="10.7" rx="1.5" fill="#E6EBEE"/>
+<rect x="48.6" y="0.7" width="10.7" height="10.7" rx="1.5" fill="#EAEFF3"/>
+<rect x="60.6" y="0.7" width="10.7" height="10.7" rx="1.5" fill="#173E5F"/>
+<rect x="72.7" y="0.7" width="10.7" height="10.7" rx="1.5" fill="#28678A"/>
+<rect x="84.7" y="0.7" width="10.7" height="10.7" rx="1.5" fill="#CBD0D2"/>
+<rect x="24.6" y="12.7" width="10.7" height="10.7" rx="1.5" fill="#60884D"/>
+<rect x="36.6" y="12.7" width="10.7" height="10.7" rx="1.5" fill="#2D7299"/>
+<rect x="48.6" y="12.7" width="10.7" height="10.7" rx="1.5" fill="#F5FBFE"/>
+<rect x="60.6" y="12.7" width="10.7" height="10.7" rx="1.5" fill="#2C6F96"/>
+<rect x="72.7" y="12.7" width="10.7" height="10.7" rx="1.5" fill="#2A6C90"/>
+<rect x="84.7" y="12.7" width="10.7" height="10.7" rx="1.5" fill="#DCE1E4"/>
+<rect x="96.7" y="12.7" width="10.7" height="10.7" rx="1.5" fill="#517241"/>
+<rect x="12.7" y="24.6" width="10.7" height="10.7" rx="1.5" fill="#60874D"/>
+<rect x="24.6" y="24.6" width="10.7" height="10.7" rx="1.5" fill="#2D749B"/>
+<rect x="36.6" y="24.6" width="10.7" height="10.7" rx="1.5" fill="#1E547E"/>
+<rect x="48.6" y="24.6" width="10.7" height="10.7" rx="1.5" fill="#1E537D"/>
+<rect x="60.6" y="24.6" width="10.7" height="10.7" rx="1.5" fill="#2C7097"/>
+<rect x="72.7" y="24.6" width="10.7" height="10.7" rx="1.5" fill="#5D834B"/>
+<rect x="84.7" y="24.6" width="10.7" height="10.7" rx="1.5" fill="#597D47"/>
+<rect x="96.7" y="24.6" width="10.7" height="10.7" rx="1.5" fill="#537543"/>
+<rect x="108.7" y="24.6" width="10.7" height="10.7" rx="1.5" fill="#4B693C"/>
+<rect x="0.7" y="36.6" width="10.7" height="10.7" rx="1.5" fill="#29698C"/>
+<rect x="12.7" y="36.6" width="10.7" height="10.7" rx="1.5" fill="#184264"/>
+<rect x="24.6" y="36.6" width="10.7" height="10.7" rx="1.5" fill="#1E547D"/>
+<rect x="36.6" y="36.6" width="10.7" height="10.7" rx="1.5" fill="#1E547D"/>
+<rect x="48.6" y="36.6" width="10.7" height="10.7" rx="1.5" fill="#1E537C"/>
+<rect x="60.6" y="36.6" width="10.7" height="10.7" rx="1.5" fill="#60874D"/>
+<rect x="72.7" y="36.6" width="10.7" height="10.7" rx="1.5" fill="#5D834A"/>
+<rect x="84.7" y="36.6" width="10.7" height="10.7" rx="1.5" fill="#898D56"/>
+<rect x="96.7" y="36.6" width="10.7" height="10.7" rx="1.5" fill="#537543"/>
+<rect x="108.7" y="36.6" width="10.7" height="10.7" rx="1.5" fill="#4C6B3D"/>
+<rect x="120.7" y="36.6" width="10.7" height="10.7" rx="1.5" fill="#415C34"/>
+<rect x="0.7" y="48.6" width="10.7" height="10.7" rx="1.5" fill="#2A6A8F"/>
+<rect x="12.7" y="48.6" width="10.7" height="10.7" rx="1.5" fill="#184163"/>
+<rect x="24.6" y="48.6" width="10.7" height="10.7" rx="1.5" fill="#1E527B"/>
+<rect x="36.6" y="48.6" width="10.7" height="10.7" rx="1.5" fill="#1E527B"/>
+<rect x="48.6" y="48.6" width="10.7" height="10.7" rx="1.5" fill="#2C7096"/>
+<rect x="60.6" y="48.6" width="10.7" height="10.7" rx="1.5" fill="#1B2026"/>
+<rect x="72.7" y="48.6" width="10.7" height="10.7" rx="1.5" fill="#2A6A8E"/>
+<rect x="84.7" y="48.6" width="10.7" height="10.7" rx="1.5" fill="#577A46"/>
+<rect x="96.7" y="48.6" width="10.7" height="10.7" rx="1.5" fill="#BE9F6E"/>
+<rect x="108.7" y="48.6" width="10.7" height="10.7" rx="1.5" fill="#AF9265"/>
+<rect x="120.7" y="48.6" width="10.7" height="10.7" rx="1.5" fill="#415C34"/>
+<rect x="0.7" y="60.6" width="10.7" height="10.7" rx="1.5" fill="#29688B"/>
+<rect x="12.7" y="60.6" width="10.7" height="10.7" rx="1.5" fill="#174061"/>
+<rect x="24.6" y="60.6" width="10.7" height="10.7" rx="1.5" fill="#1D5078"/>
+<rect x="36.6" y="60.6" width="10.7" height="10.7" rx="1.5" fill="#1D5078"/>
+<rect x="48.6" y="60.6" width="10.7" height="10.7" rx="1.5" fill="#D9B57E"/>
+<rect x="60.6" y="60.6" width="10.7" height="10.7" rx="1.5" fill="#D4B17B"/>
+<rect x="72.7" y="60.6" width="10.7" height="10.7" rx="1.5" fill="#CDAB76"/>
+<rect x="84.7" y="60.6" width="10.7" height="10.7" rx="1.5" fill="#C4A371"/>
+<rect x="96.7" y="60.6" width="10.7" height="10.7" rx="1.5" fill="#B89A6A"/>
+<rect x="108.7" y="60.6" width="10.7" height="10.7" rx="1.5" fill="#A98D61"/>
+<rect x="120.7" y="60.6" width="10.7" height="10.7" rx="1.5" fill="#102C43"/>
+<rect x="0.7" y="72.7" width="10.7" height="10.7" rx="1.5" fill="#3A633C"/>
+<rect x="12.7" y="72.7" width="10.7" height="10.7" rx="1.5" fill="#163D5D"/>
+<rect x="24.6" y="72.7" width="10.7" height="10.7" rx="1.5" fill="#1C4D74"/>
+<rect x="36.6" y="72.7" width="10.7" height="10.7" rx="1.5" fill="#2A6A8F"/>
+<rect x="48.6" y="72.7" width="10.7" height="10.7" rx="1.5" fill="#D1AE79"/>
+<rect x="60.6" y="72.7" width="10.7" height="10.7" rx="1.5" fill="#CCAA76"/>
+<rect x="72.7" y="72.7" width="10.7" height="10.7" rx="1.5" fill="#C5A472"/>
+<rect x="84.7" y="72.7" width="10.7" height="10.7" rx="1.5" fill="#9C8958"/>
+<rect x="96.7" y="72.7" width="10.7" height="10.7" rx="1.5" fill="#928052"/>
+<rect x="108.7" y="72.7" width="10.7" height="10.7" rx="1.5" fill="#1F506B"/>
+<rect x="120.7" y="72.7" width="10.7" height="10.7" rx="1.5" fill="#102C43"/>
+<rect x="0.7" y="84.7" width="10.7" height="10.7" rx="1.5" fill="#6A7843"/>
+<rect x="12.7" y="84.7" width="10.7" height="10.7" rx="1.5" fill="#39633B"/>
+<rect x="24.6" y="84.7" width="10.7" height="10.7" rx="1.5" fill="#1A496D"/>
+<rect x="36.6" y="84.7" width="10.7" height="10.7" rx="1.5" fill="#1A496E"/>
+<rect x="48.6" y="84.7" width="10.7" height="10.7" rx="1.5" fill="#276486"/>
+<rect x="60.6" y="84.7" width="10.7" height="10.7" rx="1.5" fill="#266182"/>
+<rect x="72.7" y="84.7" width="10.7" height="10.7" rx="1.5" fill="#365D38"/>
+<rect x="84.7" y="84.7" width="10.7" height="10.7" rx="1.5" fill="#345935"/>
+<rect x="96.7" y="84.7" width="10.7" height="10.7" rx="1.5" fill="#305232"/>
+<rect x="108.7" y="84.7" width="10.7" height="10.7" rx="1.5" fill="#1E4C66"/>
+<rect x="120.7" y="84.7" width="10.7" height="10.7" rx="1.5" fill="#102C43"/>
+<rect x="12.7" y="96.7" width="10.7" height="10.7" rx="1.5" fill="#6A7843"/>
+<rect x="24.6" y="96.7" width="10.7" height="10.7" rx="1.5" fill="#143753"/>
+<rect x="36.6" y="96.7" width="10.7" height="10.7" rx="1.5" fill="#184466"/>
+<rect x="48.6" y="96.7" width="10.7" height="10.7" rx="1.5" fill="#184365"/>
+<rect x="60.6" y="96.7" width="10.7" height="10.7" rx="1.5" fill="#184262"/>
+<rect x="72.7" y="96.7" width="10.7" height="10.7" rx="1.5" fill="#335734"/>
+<rect x="84.7" y="96.7" width="10.7" height="10.7" rx="1.5" fill="#305231"/>
+<rect x="96.7" y="96.7" width="10.7" height="10.7" rx="1.5" fill="#5A6538"/>
+<rect x="108.7" y="96.7" width="10.7" height="10.7" rx="1.5" fill="#1E4C66"/>
+<rect x="24.6" y="108.7" width="10.7" height="10.7" rx="1.5" fill="#12304A"/>
+<rect x="36.6" y="108.7" width="10.7" height="10.7" rx="1.5" fill="#12324B"/>
+<rect x="48.6" y="108.7" width="10.7" height="10.7" rx="1.5" fill="#12314B"/>
+<rect x="60.6" y="108.7" width="10.7" height="10.7" rx="1.5" fill="#113049"/>
+<rect x="72.7" y="108.7" width="10.7" height="10.7" rx="1.5" fill="#5C683A"/>
+<rect x="84.7" y="108.7" width="10.7" height="10.7" rx="1.5" fill="#415C34"/>
+<rect x="96.7" y="108.7" width="10.7" height="10.7" rx="1.5" fill="#1E4C66"/>
+<rect x="36.6" y="120.7" width="10.7" height="10.7" rx="1.5" fill="#102C43"/>
+<rect x="48.6" y="120.7" width="10.7" height="10.7" rx="1.5" fill="#102C43"/>
+<rect x="60.6" y="120.7" width="10.7" height="10.7" rx="1.5" fill="#102C43"/>
+<rect x="72.7" y="120.7" width="10.7" height="10.7" rx="1.5" fill="#102C43"/>
+<rect x="84.7" y="120.7" width="10.7" height="10.7" rx="1.5" fill="#1E4C66"/>
+<rect x="73.4" y="28.6" width="21.4" height="21.4" rx="3.0" fill="#06090C" opacity=".45"/>
+<rect x="71.9" y="25.6" width="21.4" height="21.4" rx="3.0" fill="#5E844B" stroke="#ECE8DF" stroke-width="2.2"/></symbol>
+  <!-- a custom set: 24 px grid, 1.5 px square-capped strokes, each built around one solid tile -->
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15"/><path d="M3 16l5-4.5 4 3.5 3-2.5 6 5"/><rect class="f" x="14.5" y="7.5" width="3.5" height="3.5"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/><rect class="f" x="9" y="9" width="6" height="6"/></symbol>
+  <symbol id="i-library" viewBox="0 0 24 24"><rect x="8" y="3" width="13" height="13"/><path d="M5.5 6.5V18.5H17.5M3 9v12h12"/><rect class="f" x="12" y="7" width="5" height="5"/></symbol>
+  <symbol id="i-finish" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18"/><path class="f" d="M21 3v18H3z" opacity=".9"/></symbol>
+  <symbol id="i-coast" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18"/><path d="M3 12.5c2.5-3 5 1.5 7.5-1s5-3.5 10.5-.5"/><path d="M6 21l3.5-3.5M11 21l5-5M16 21l5-5"/></symbol>
+  <symbol id="i-build" viewBox="0 0 24 24"><rect class="f" x="4" y="4" width="7" height="7"/><rect x="13.75" y="4.75" width="5.5" height="5.5"/><rect x="4.75" y="13.75" width="5.5" height="5.5"/><rect class="f" x="13" y="13" width="7" height="7"/></symbol>
+  <symbol id="i-compare" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15"/><rect class="f" x="12" y="4.5" width="9" height="15"/></symbol>
+  <symbol id="i-tour" viewBox="0 0 24 24"><ellipse cx="12" cy="12.5" rx="9.5" ry="4.5" transform="rotate(-24 12 12.5)"/><circle cx="12" cy="12.5" r="2.6"/><rect class="f" x="17.4" y="5.2" width="3.6" height="3.6"/></symbol>
+  <symbol id="i-report" viewBox="0 0 24 24"><path d="M3 21h18"/><rect class="f" x="4" y="13" width="4" height="8"/><rect x="10.75" y="8.75" width="3.5" height="12.25"/><rect x="16.75" y="4.75" width="3.5" height="16.25"/></symbol>
+  <symbol id="i-save" viewBox="0 0 24 24"><rect class="f" x="10" y="3" width="4" height="4"/><path d="M12 7v9M8 12.5l4 4 4-4M4 15v5h16v-5"/></symbol>
+  <symbol id="i-sat" viewBox="0 0 24 24"><rect class="f" x="9.5" y="9.5" width="5" height="5"/><path d="M2 9.5h5v5H2zM17 9.5h5v5h-5zM4.5 9.5v5M19.5 9.5v5M7 12h2.5M14.5 12H17M12 14.5v3M10 19.5h4"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-fit" viewBox="0 0 24 24"><path d="M3 8V3h5M16 3h5v5M21 16v5h-5M8 21H3v-5"/><rect class="f" x="10" y="10" width="4" height="4"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M8 4h12v12M20 4L6 18"/></symbol>
+  <symbol id="i-poster" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18"/><path d="M5 15h14"/><rect class="f" x="8" y="6" width="3" height="3"/><rect class="f" x="13" y="9" width="3" height="3"/></symbol>
+  <symbol id="i-present" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12"/><path d="M12 16v4M8 20h8"/><rect class="f" x="10" y="8" width="4" height="4"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14l4-4M8.5 11.5l-3 3a3 3 0 0 0 4 4l3-3M15.5 12.5l3-3a3 3 0 0 0-4-4l-3 3"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="M14 6l-6 6 6 6"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="M10 6l6 6-6 6"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12"/><path d="M5 15V4h11"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><rect class="f" x="3" y="5" width="3" height="3"/><rect class="f" x="3" y="10.5" width="3" height="3"/><rect class="f" x="3" y="16" width="3" height="3"/><path d="M9 6.5h12M9 12h12M9 17.5h8"/></symbol>
+</svg>
+
+<div class="splash" id="splash" role="status">
+  <div>
+    <svg class="globe" viewBox="-4 -30 140 166" aria-hidden="true"><rect class="t" style="--d:0.52s" x="36.6" y="0.7" width="10.7" height="10.7" rx="1.5" fill="#E6EBEE"/><rect class="t" style="--d:0.24s" x="48.6" y="0.7" width="10.7" height="10.7" rx="1.5" fill="#EAEFF3"/><rect class="t" style="--d:1.04s" x="60.6" y="0.7" width="10.7" height="10.7" rx="1.5" fill="#173E5F"/><rect class="t" style="--d:0.12s" x="72.7" y="0.7" width="10.7" height="10.7" rx="1.5" fill="#28678A"/><rect class="t" style="--d:0.86s" x="84.7" y="0.7" width="10.7" height="10.7" rx="1.5" fill="#CBD0D2"/><rect class="t" style="--d:0.59s" x="24.6" y="12.7" width="10.7" height="10.7" rx="1.5" fill="#60884D"/><rect class="t" style="--d:0.09s" x="36.6" y="12.7" width="10.7" height="10.7" rx="1.5" fill="#2D7299"/><rect class="t" style="--d:0.81s" x="48.6" y="12.7" width="10.7" height="10.7" rx="1.5" fill="#F5FBFE"/><rect class="t" style="--d:0.06s" x="60.6" y="12.7" width="10.7" height="10.7" rx="1.5" fill="#2C6F96"/><rect class="t" style="--d:0.69s" x="72.7" y="12.7" width="10.7" height="10.7" rx="1.5" fill="#2A6C90"/><rect class="t" style="--d:0.11s" x="84.7" y="12.7" width="10.7" height="10.7" rx="1.5" fill="#DCE1E4"/><rect class="t" style="--d:0.15s" x="96.7" y="12.7" width="10.7" height="10.7" rx="1.5" fill="#517241"/><rect class="t" style="--d:0.68s" x="12.7" y="24.6" width="10.7" height="10.7" rx="1.5" fill="#60874D"/><rect class="t" style="--d:1.32s" x="24.6" y="24.6" width="10.7" height="10.7" rx="1.5" fill="#2D749B"/><rect class="t" style="--d:0.20s" x="36.6" y="24.6" width="10.7" height="10.7" rx="1.5" fill="#1E547E"/><rect class="t" style="--d:0.36s" x="48.6" y="24.6" width="10.7" height="10.7" rx="1.5" fill="#1E537D"/><rect class="t" style="--d:1.00s" x="60.6" y="24.6" width="10.7" height="10.7" rx="1.5" fill="#2C7097"/><rect class="t" style="--d:1.52s" x="72.7" y="24.6" width="10.7" height="10.7" rx="1.5" fill="#5D834B"/><rect class="t" style="--d:0.92s" x="84.7" y="24.6" width="10.7" height="10.7" rx="1.5" fill="#597D47"/><rect class="t" style="--d:0.63s" x="96.7" y="24.6" width="10.7" height="10.7" rx="1.5" fill="#537543"/><rect class="t" style="--d:1.56s" x="108.7" y="24.6" width="10.7" height="10.7" rx="1.5" fill="#4B693C"/><rect class="t" style="--d:0.07s" x="0.7" y="36.6" width="10.7" height="10.7" rx="1.5" fill="#29698C"/><rect class="t" style="--d:1.37s" x="12.7" y="36.6" width="10.7" height="10.7" rx="1.5" fill="#184264"/><rect class="t" style="--d:0.46s" x="24.6" y="36.6" width="10.7" height="10.7" rx="1.5" fill="#1E547D"/><rect class="t" style="--d:0.23s" x="36.6" y="36.6" width="10.7" height="10.7" rx="1.5" fill="#1E547D"/><rect class="t" style="--d:0.19s" x="48.6" y="36.6" width="10.7" height="10.7" rx="1.5" fill="#1E537C"/><rect class="t" style="--d:0.49s" x="60.6" y="36.6" width="10.7" height="10.7" rx="1.5" fill="#60874D"/><rect class="t" style="--d:1.31s" x="72.7" y="36.6" width="10.7" height="10.7" rx="1.5" fill="#5D834A"/><rect class="t" style="--d:0.29s" x="84.7" y="36.6" width="10.7" height="10.7" rx="1.5" fill="#898D56"/><rect class="t" style="--d:0.93s" x="96.7" y="36.6" width="10.7" height="10.7" rx="1.5" fill="#537543"/><rect class="t" style="--d:1.02s" x="108.7" y="36.6" width="10.7" height="10.7" rx="1.5" fill="#4C6B3D"/><rect class="t" style="--d:0.60s" x="120.7" y="36.6" width="10.7" height="10.7" rx="1.5" fill="#415C34"/><rect class="t" style="--d:0.88s" x="0.7" y="48.6" width="10.7" height="10.7" rx="1.5" fill="#2A6A8F"/><rect class="t" style="--d:0.10s" x="12.7" y="48.6" width="10.7" height="10.7" rx="1.5" fill="#184163"/><rect class="t" style="--d:0.10s" x="24.6" y="48.6" width="10.7" height="10.7" rx="1.5" fill="#1E527B"/><rect class="t" style="--d:0.33s" x="36.6" y="48.6" width="10.7" height="10.7" rx="1.5" fill="#1E527B"/><rect class="t" style="--d:1.09s" x="48.6" y="48.6" width="10.7" height="10.7" rx="1.5" fill="#2C7096"/><rect class="t" style="--d:0.68s" x="60.6" y="48.6" width="10.7" height="10.7" rx="1.5" fill="#1B2026"/><rect class="t" style="--d:0.50s" x="72.7" y="48.6" width="10.7" height="10.7" rx="1.5" fill="#2A6A8E"/><rect class="t" style="--d:0.94s" x="84.7" y="48.6" width="10.7" height="10.7" rx="1.5" fill="#577A46"/><rect class="t" style="--d:0.73s" x="96.7" y="48.6" width="10.7" height="10.7" rx="1.5" fill="#BE9F6E"/><rect class="t" style="--d:0.48s" x="108.7" y="48.6" width="10.7" height="10.7" rx="1.5" fill="#AF9265"/><rect class="t" style="--d:1.27s" x="120.7" y="48.6" width="10.7" height="10.7" rx="1.5" fill="#415C34"/><rect class="t" style="--d:1.12s" x="0.7" y="60.6" width="10.7" height="10.7" rx="1.5" fill="#29688B"/><rect class="t" style="--d:0.39s" x="12.7" y="60.6" width="10.7" height="10.7" rx="1.5" fill="#174061"/><rect class="t" style="--d:0.92s" x="24.6" y="60.6" width="10.7" height="10.7" rx="1.5" fill="#1D5078"/><rect class="t" style="--d:0.84s" x="36.6" y="60.6" width="10.7" height="10.7" rx="1.5" fill="#1D5078"/><rect class="t" style="--d:1.40s" x="48.6" y="60.6" width="10.7" height="10.7" rx="1.5" fill="#D9B57E"/><rect class="t" style="--d:1.17s" x="60.6" y="60.6" width="10.7" height="10.7" rx="1.5" fill="#D4B17B"/><rect class="t" style="--d:0.46s" x="72.7" y="60.6" width="10.7" height="10.7" rx="1.5" fill="#CDAB76"/><rect class="t" style="--d:1.57s" x="84.7" y="60.6" width="10.7" height="10.7" rx="1.5" fill="#C4A371"/><rect class="t" style="--d:0.19s" x="96.7" y="60.6" width="10.7" height="10.7" rx="1.5" fill="#B89A6A"/><rect class="t" style="--d:0.67s" x="108.7" y="60.6" width="10.7" height="10.7" rx="1.5" fill="#A98D61"/><rect class="t" style="--d:1.21s" x="120.7" y="60.6" width="10.7" height="10.7" rx="1.5" fill="#102C43"/><rect class="t" style="--d:0.24s" x="0.7" y="72.7" width="10.7" height="10.7" rx="1.5" fill="#3A633C"/><rect class="t" style="--d:0.78s" x="12.7" y="72.7" width="10.7" height="10.7" rx="1.5" fill="#163D5D"/><rect class="t" style="--d:0.06s" x="24.6" y="72.7" width="10.7" height="10.7" rx="1.5" fill="#1C4D74"/><rect class="t" style="--d:1.07s" x="36.6" y="72.7" width="10.7" height="10.7" rx="1.5" fill="#2A6A8F"/><rect class="t" style="--d:1.22s" x="48.6" y="72.7" width="10.7" height="10.7" rx="1.5" fill="#D1AE79"/><rect class="t" style="--d:0.92s" x="60.6" y="72.7" width="10.7" height="10.7" rx="1.5" fill="#CCAA76"/><rect class="t" style="--d:1.40s" x="72.7" y="72.7" width="10.7" height="10.7" rx="1.5" fill="#C5A472"/><rect class="t" style="--d:0.50s" x="84.7" y="72.7" width="10.7" height="10.7" rx="1.5" fill="#9C8958"/><rect class="t" style="--d:1.11s" x="96.7" y="72.7" width="10.7" height="10.7" rx="1.5" fill="#928052"/><rect class="t" style="--d:0.95s" x="108.7" y="72.7" width="10.7" height="10.7" rx="1.5" fill="#1F506B"/><rect class="t" style="--d:0.93s" x="120.7" y="72.7" width="10.7" height="10.7" rx="1.5" fill="#102C43"/><rect class="t" style="--d:0.73s" x="0.7" y="84.7" width="10.7" height="10.7" rx="1.5" fill="#6A7843"/><rect class="t" style="--d:1.34s" x="12.7" y="84.7" width="10.7" height="10.7" rx="1.5" fill="#39633B"/><rect class="t" style="--d:1.51s" x="24.6" y="84.7" width="10.7" height="10.7" rx="1.5" fill="#1A496D"/><rect class="t" style="--d:0.76s" x="36.6" y="84.7" width="10.7" height="10.7" rx="1.5" fill="#1A496E"/><rect class="t" style="--d:1.06s" x="48.6" y="84.7" width="10.7" height="10.7" rx="1.5" fill="#276486"/><rect class="t" style="--d:0.10s" x="60.6" y="84.7" width="10.7" height="10.7" rx="1.5" fill="#266182"/><rect class="t" style="--d:1.12s" x="72.7" y="84.7" width="10.7" height="10.7" rx="1.5" fill="#365D38"/><rect class="t" style="--d:1.04s" x="84.7" y="84.7" width="10.7" height="10.7" rx="1.5" fill="#345935"/><rect class="t" style="--d:1.59s" x="96.7" y="84.7" width="10.7" height="10.7" rx="1.5" fill="#305232"/><rect class="t" style="--d:1.32s" x="108.7" y="84.7" width="10.7" height="10.7" rx="1.5" fill="#1E4C66"/><rect class="t" style="--d:0.46s" x="120.7" y="84.7" width="10.7" height="10.7" rx="1.5" fill="#102C43"/><rect class="t" style="--d:0.62s" x="12.7" y="96.7" width="10.7" height="10.7" rx="1.5" fill="#6A7843"/><rect class="t" style="--d:1.07s" x="24.6" y="96.7" width="10.7" height="10.7" rx="1.5" fill="#143753"/><rect class="t" style="--d:0.04s" x="36.6" y="96.7" width="10.7" height="10.7" rx="1.5" fill="#184466"/><rect class="t" style="--d:0.74s" x="48.6" y="96.7" width="10.7" height="10.7" rx="1.5" fill="#184365"/><rect class="t" style="--d:0.27s" x="60.6" y="96.7" width="10.7" height="10.7" rx="1.5" fill="#184262"/><rect class="t" style="--d:0.19s" x="72.7" y="96.7" width="10.7" height="10.7" rx="1.5" fill="#335734"/><rect class="t" style="--d:0.09s" x="84.7" y="96.7" width="10.7" height="10.7" rx="1.5" fill="#305231"/><rect class="t" style="--d:1.23s" x="96.7" y="96.7" width="10.7" height="10.7" rx="1.5" fill="#5A6538"/><rect class="t" style="--d:0.21s" x="108.7" y="96.7" width="10.7" height="10.7" rx="1.5" fill="#1E4C66"/><rect class="t" style="--d:0.40s" x="24.6" y="108.7" width="10.7" height="10.7" rx="1.5" fill="#12304A"/><rect class="t" style="--d:0.63s" x="36.6" y="108.7" width="10.7" height="10.7" rx="1.5" fill="#12324B"/><rect class="t" style="--d:1.39s" x="48.6" y="108.7" width="10.7" height="10.7" rx="1.5" fill="#12314B"/><rect class="t" style="--d:0.13s" x="60.6" y="108.7" width="10.7" height="10.7" rx="1.5" fill="#113049"/><rect class="t" style="--d:0.72s" x="72.7" y="108.7" width="10.7" height="10.7" rx="1.5" fill="#5C683A"/><rect class="t" style="--d:0.88s" x="84.7" y="108.7" width="10.7" height="10.7" rx="1.5" fill="#415C34"/><rect class="t" style="--d:1.41s" x="96.7" y="108.7" width="10.7" height="10.7" rx="1.5" fill="#1E4C66"/><rect class="t" style="--d:1.31s" x="36.6" y="120.7" width="10.7" height="10.7" rx="1.5" fill="#102C43"/><rect class="t" style="--d:1.38s" x="48.6" y="120.7" width="10.7" height="10.7" rx="1.5" fill="#102C43"/><rect class="t" style="--d:0.45s" x="60.6" y="120.7" width="10.7" height="10.7" rx="1.5" fill="#102C43"/><rect class="t" style="--d:0.66s" x="72.7" y="120.7" width="10.7" height="10.7" rx="1.5" fill="#102C43"/><rect class="t" style="--d:0.57s" x="84.7" y="120.7" width="10.7" height="10.7" rx="1.5" fill="#1E4C66"/><rect class="lift" x="73.4" y="28.6" width="21.4" height="21.4" rx="3.0" fill="#06090C" opacity=".45"/><rect class="lift" x="71.9" y="25.6" width="21.4" height="21.4" rx="3.0" fill="#5E844B" stroke="#ECE8DF" stroke-width="2.2"/></svg>
+    <h1>Copernicus <em>Mosaic</em></h1>
+    <div class="strip" id="splashStrip"></div>
+    <p id="splashMsg">Acquiring views of Earth</p>
+    <button type="button" class="btn2 retry" id="splashRetry" hidden onclick="location.reload()">Try again</button>
+  </div>
+</div>
+
+<main id="view" aria-label="Mosaic. Drag to pan, scroll or pinch to zoom, tap a tile to see where it is.">
+  <canvas id="stage"></canvas>
+  <canvas id="orig" hidden></canvas>
+  <canvas id="lens"></canvas>
+  <canvas id="frame"></canvas>
+  <div class="caption" id="caption" hidden>
+    <div class="left"><h2 id="capTitle"></h2><p id="capFacts"></p><span class="hint" id="capHint">Tap any tile to see where on Earth it is</span></div>
+    <button class="link-btn" type="button" id="capReport"><svg class="i" style="width:16px;height:16px"><use href="#i-report"/></svg>Report</button>
+  </div>
+  <div class="wipe" id="wipe" hidden role="slider" aria-label="Compare with your photo" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span><svg class="i" viewBox="0 0 24 24" style="width:18px;height:18px"><path d="M9 7l-4 5 4 5M15 7l4 5-4 5"/></svg></span></div>
+  <div class="wipe-tag" id="tagL" hidden>Mosaic</div><div class="wipe-tag" id="tagR" hidden>Your photo</div>
+</main>
+<div class="hover-tag" id="hoverTag" hidden></div>
+<figure class="atlas" id="atlas" hidden>
+  <canvas id="atlasMap" width="480" height="240" aria-label="World map of the places in this mosaic"></canvas>
+  <figcaption><span id="atlasCap"></span><button type="button" id="atlasX" aria-label="Hide the map"><svg class="i"><use href="#i-minus"/></svg></button></figcaption>
+</figure>
+<button type="button" class="atlas-show" id="atlasShow" hidden aria-label="Show the map of places"><svg class="i"><use href="#i-report"/></svg>Map</button>
+
+<header class="top">
+  <div class="mark">
+    <svg class="emb" aria-hidden="true"><use href="#emblem"/></svg>
+    <div class="words"><h1>Copernicus <em>Mosaic</em></h1>
+    <div class="strip" id="strip" aria-hidden="true"></div></div>
+  </div>
+  <div class="tools">
+    <button class="tool" id="btnCompare" type="button" aria-pressed="false" title="Compare with your photo (C)"><svg class="i"><use href="#i-compare"/></svg><span class="lbl">Compare</span></button>
+    <button class="tool" id="btnTour" type="button" aria-pressed="false" title="Tour the places (T)"><svg class="i"><use href="#i-tour"/></svg><span class="lbl">Tour</span></button>
+    <button class="tool" id="btnReport" type="button" aria-pressed="false" title="Report on this mosaic"><svg class="i"><use href="#i-report"/></svg><span class="lbl">Report</span></button>
+    <div class="rel">
+      <button class="tool" id="btnSave" type="button" aria-haspopup="true" aria-expanded="false" title="Save"><svg class="i"><use href="#i-save"/></svg><span class="lbl">Save</span></button>
+      <div class="menu" id="saveMenu" hidden>
+        <button type="button" data-x="quick"><svg class="i"><use href="#i-image"/></svg>Image<small>Instant, 32 pixels per tile</small></button>
+        <button type="button" data-x="poster"><svg class="i"><use href="#i-poster"/></svg>Poster<small id="posterNote">Every tile at full detail</small></button>
+        <button type="button" data-x="csv"><svg class="i"><use href="#i-list"/></svg>List of places<small>Place, date and position of every tile</small></button>
+        <label class="menu-sw"><span>Add caption and map</span><input type="checkbox" id="cartOn" checked></label>
+        <button type="button" data-x="link"><svg class="i"><use href="#i-link"/></svg>Copy link<small>Opens this mosaic with the same settings</small></button>
+      </div>
+    </div>
+    <button class="tool" id="btnPresent" type="button" aria-pressed="false" title="Present full screen (P)"><svg class="i"><use href="#i-present"/></svg><span class="lbl">Present</span></button>
+    <button class="tool" id="btnAbout" type="button" title="About the satellite and the method (?)"><svg class="i"><use href="#i-sat"/></svg><span class="lbl">About</span></button>
+  </div>
+</header>
+
+<div class="zoom" aria-label="Zoom">
+  <button class="tool" id="zIn" type="button" title="Zoom in (+)"><svg class="i"><use href="#i-plus"/></svg></button>
+  <button class="tool" id="zOut" type="button" title="Zoom out (−)"><svg class="i"><use href="#i-minus"/></svg></button>
+  <button class="tool" id="zFit" type="button" title="Fit to screen (0)"><svg class="i"><use href="#i-fit"/></svg></button>
+</div>
+
+<nav class="rail" aria-label="Mosaic settings">
+  <div class="sections" id="sections">
+    <span class="indicator" id="indicator"></span>
+    <button class="sec" data-d="image" aria-expanded="false" aria-controls="drawer"><canvas class="thumb" id="railThumb" width="60" height="60"></canvas><span class="txt"><small>Image</small><span class="v" id="vImage">Earth</span></span></button>
+    <button class="sec" data-d="grid" aria-expanded="false" aria-controls="drawer"><svg class="i"><use href="#i-grid"/></svg><span class="txt"><small>Grid</small><span class="v" id="vGrid">–</span></span></button>
+    <button class="sec" data-d="library" aria-expanded="false" aria-controls="drawer"><svg class="i"><use href="#i-library"/></svg><span class="txt"><small>Library</small><span class="v" id="vLib">–</span></span></button>
+    <button class="sec" data-d="finish" aria-expanded="false" aria-controls="drawer"><svg class="i"><use href="#i-finish"/></svg><span class="txt"><small>Finish</small><span class="v" id="vFinish">–</span></span></button>
+    <button class="sec" data-d="coast" aria-expanded="false" aria-controls="drawer"><svg class="i"><use href="#i-coast"/></svg><span class="txt"><small>Coastlines</small><span class="v" id="vCoast">Off</span></span></button>
+  </div>
+  <button class="build" id="build" type="button"><svg class="i"><use href="#i-build"/></svg><span class="lbl">Build mosaic</span><span class="prog" id="prog"></span></button>
+</nav>
+
+<section class="drawer" id="drawer" hidden role="dialog" aria-labelledby="drawerTitle">
+  <div class="grabber" id="grabber" aria-hidden="true"></div>
+  <header><h3 id="drawerTitle"></h3><button class="icon-x" id="drawerX" type="button" aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button></header>
+  <div class="body">
+    <!-- image -->
+    <div class="pane" data-pane="image">
+      <label class="drop" id="drop" for="file" tabindex="0"><svg class="i"><use href="#i-image"/></svg><strong>Choose a photo</strong><span>or drop it anywhere on the page, or paste it. It never leaves your device.</span></label>
+      <input type="file" id="file" accept="image/*">
+      <div class="field"><div class="field-h"><h4>Samples</h4></div><div class="samples" id="samples"></div></div>
+      <div class="field">
+        <div class="field-h"><h4>A word</h4></div>
+        <div class="word"><input id="wordIn" maxlength="24" placeholder="Copernicus" aria-label="Word to build in coastlines"><button class="btn2" id="wordGo" type="button">Build it</button></div>
+        <p class="note">The word is drawn with real shorelines, using Coastlines mode.</p>
+      </div>
+    </div>
+    <!-- grid -->
+    <div class="pane" data-pane="grid">
+      <div class="field"><div class="field-h"><h4>Detail</h4></div>
+        <div class="presets4" id="gridPresets">
+          <button type="button" data-cols="28"><i style="--n:4"></i><b>Bold</b><small>28 across</small></button>
+          <button type="button" data-cols="56"><i style="--n:7"></i><b>Classic</b><small>56 across</small></button>
+          <button type="button" data-cols="96"><i style="--n:11"></i><b>Fine</b><small>96 across</small></button>
+          <button type="button" data-cols="max"><i style="--n:15"></i><b>Finest</b><small id="maxLbl">most</small></button>
+        </div></div>
+      <div class="field">
+        <div class="field-h"><h4>Tiles across</h4><output id="colsOut"></output></div>
+        <div class="ruler"><span class="fill" id="colsFill"></span><input type="range" id="cols" min="8" max="120" value="60" aria-label="Tiles across"></div>
+        <p class="note" id="gridNote"></p>
+      </div>
+      <div class="field"><div class="field-h"><h4>Repeats</h4></div>
+        <div class="seg" id="repeats"><span class="knob"></span><button type="button" data-k="1" aria-pressed="true">Never</button><button type="button" data-k="2">Up to 2</button><button type="button" data-k="4">Up to 4</button></div>
+        <p class="note">Allowing repeats lets you use more tiles across than the library holds.</p></div>
+      <div class="field"><div class="field-h"><h4>Match each cell by</h4></div>
+        <div class="seg" id="matchBy"><span class="knob"></span><button type="button" data-m="grid" aria-pressed="true">Colour and layout</button><button type="button" data-m="mean">Colour only</button></div></div>
+      <label class="switch"><span>Keep each place apart<small>Tiles from the same scene never touch</small></span><input type="checkbox" id="apart" checked></label>
+    </div>
+    <!-- library -->
+    <div class="pane" data-pane="library">
+      <div class="field"><div class="field-h"><h4>Looks</h4></div><div class="looks" id="looks"></div></div>
+      <p class="note" id="filterNote"></p>
+      <div class="field"><div class="list-h"><h4 style="margin:0;font-size:13px">Themes</h4><button type="button" id="famAll">Select all</button></div><div class="list" id="famList"></div></div>
+      <div class="field"><div class="list-h"><h4 style="margin:0;font-size:13px">Light the satellite sees</h4></div><div class="list" id="recList"></div></div>
+      <div class="field" id="distField"><div class="list-h"><h4 style="margin:0;font-size:13px">Distance</h4></div><div class="list" id="distList"></div></div>
+      <div class="field"><div class="list-h"><h4 style="margin:0;font-size:13px">Regions</h4></div><div class="list" id="regList"></div></div>
+    </div>
+    <!-- finish -->
+    <div class="pane" data-pane="finish">
+      <div class="field"><div class="field-h"><h4>Take the photo's hues</h4><output id="xferOut">0%</output></div>
+        <div class="ruler"><span class="fill" id="xferFill"></span><input type="range" id="xfer" min="0" max="100" value="0" aria-label="Hue taken from the photo"></div>
+        <p class="note">Each place keeps its texture and takes the hue of your photo.</p></div>
+      <div class="field"><div class="field-h"><h4>Colour wash</h4><output id="tintOut">10%</output></div>
+        <div class="ruler"><span class="fill" id="tintFill"></span><input type="range" id="tint" min="0" max="50" value="10" aria-label="Wash of the photo's colour"></div></div>
+      <div class="field"><div class="field-h"><h4>Gaps between tiles</h4><output id="groutOut">None</output></div>
+        <div class="ruler"><span class="fill" id="groutFill"></span><input type="range" id="grout" min="0" max="4" value="0" step="1" aria-label="Gap between tiles"></div>
+        <div class="seg" id="groutCol"><span class="knob"></span><button type="button" data-g="#101317" aria-pressed="true">Dark gaps</button><button type="button" data-g="#ECE8DF">Paper gaps</button></div></div>
+      <p class="note">These apply at once, without matching again.</p>
+    </div>
+    <!-- coastlines -->
+    <div class="pane" data-pane="coast">
+      <p class="note">Draw the outline of your image with the planet's own edges. Every tile on the outline is a real coast, lake shore or river bank, turned until its shape follows yours.</p>
+      <label class="switch"><span>Draw with coastlines<small>Best for logos, words and clear shapes</small></span><input type="checkbox" id="shapeOn"></label>
+      <div class="field"><div class="field-h"><h4>The shape becomes</h4></div>
+        <div class="seg" id="shapeIs"><span class="knob"></span><button type="button" data-s="land" aria-pressed="true">Land in the sea</button><button type="button" data-s="water">Water in land</button></div></div>
+      <canvas class="mask-preview" id="maskPrev" width="240" height="120" aria-label="Preview of the shape"></canvas>
+      <div class="field"><div class="field-h"><h4>Outline threshold</h4><output id="thrOut">auto</output></div>
+        <div class="ruler"><span class="fill" id="thrFill"></span><input type="range" id="thr" min="0" max="255" value="0" aria-label="Brightness that separates shape from background, 0 is automatic"></div></div>
+      <label class="switch"><span>Swap shape and background</span><input type="checkbox" id="invert"></label>
+      <label class="switch"><span>Turn tiles to fit<small>Rotating and mirroring finds many more shorelines</small></span><input type="checkbox" id="rotate" checked></label>
+      <label class="switch"><span>Colour from the photo<small>Off keeps the natural colours of land and sea</small></span><input type="checkbox" id="shapeColour"></label>
+    </div>
+    <!-- report -->
+    <div class="pane" data-pane="report">
+      <dl class="sheet" id="sheet"></dl>
+      <div class="field"><div class="field-h"><h4>Themes</h4></div><div class="fam-bar" id="famBar"></div><div class="legend" id="legend"></div></div>
+      <div class="field"><div class="field-h"><h4>Where the tiles come from</h4></div><canvas class="world" id="worldUsed" width="720" height="360"></canvas>
+        <p class="note">Each coloured dot is a tile of your mosaic. Grey dots are the rest of the library.</p></div>
+      <div class="field"><div class="field-h"><h4>Regions</h4></div><div class="bars" id="regBars"></div></div>
+      <div class="field"><div class="field-h"><h4>Years the satellites passed</h4></div><div class="years" id="yearBars"></div></div>
+      <div class="field"><div class="field-h"><h4>The ends of your mosaic</h4></div><dl class="facts ends" id="ends"></dl></div>
+      <p class="note" id="uniqNote"></p>
+    </div>
+  </div>
+</section>
+
+<article class="dossier" id="card" hidden aria-live="polite">
+  <div class="pic"><img id="cardImg" alt=""><span class="turned" id="cardTurned" hidden>Turned to fit</span><div class="collar"><span id="collarL"></span><span id="collarR"></span></div>
+    <button class="close" id="cardX" type="button" aria-label="Close"><svg class="i" style="width:18px;height:18px"><use href="#i-x"/></svg></button></div>
+  <div class="in">
+    <div class="card-top"><span class="chip" id="cardFam"></span><span class="chip" id="cardRec"></span></div>
+    <h2 id="cardTitle"></h2>
+    <dl class="facts" id="cardMeta"></dl>
+    <div class="bands" id="cardBands"></div>
+    <div class="locator"><canvas class="world" id="worldOne" width="640" height="320" aria-label="Position on a world map"></canvas><canvas class="zoomloc" id="zoomLoc" width="240" height="240" aria-label="The library around this place"></canvas></div>
+    <p class="note" id="nearNote"></p>
+    <div class="links" id="cardLinks"></div>
+  </div>
+  <div class="walk"><button type="button" id="walkPrev" aria-label="Previous tile"><svg class="i"><use href="#i-prev"/></svg></button><span id="walkPos"></span><button type="button" id="walkNext" aria-label="Next tile"><svg class="i"><use href="#i-next"/></svg></button><small class="walk-hint">Arrow keys walk the mosaic</small></div>
+</article>
+
+<div class="status" id="status" hidden role="status"><span id="statusMsg"></span><button id="statusBtn" type="button" hidden>Cancel</button></div>
+<div class="tourbar" id="tourbar" hidden><span class="ticks" id="tourTicks"></span><button id="tourPause" type="button">Pause</button><button id="tourNext" type="button">Next</button><button id="tourStop" type="button">Stop</button></div>
+<div class="coach" id="coach" hidden role="dialog" aria-labelledby="coachT">
+  <b id="coachT">Make it yours</b>
+  <p>Drop any photo onto the page, or choose one. Every square becomes a real place on Earth. Tap a square to visit it.</p>
+  <div class="coach-b"><button type="button" class="btn1" id="coachPick">Choose a photo</button><button type="button" class="btn2" id="coachLater">Later</button></div>
+</div>
+<div class="presentbar" id="presentbar" hidden><button type="button" id="pbTour"><svg class="i"><use href="#i-tour"/></svg>Tour</button><button type="button" id="pbCompare"><svg class="i"><use href="#i-compare"/></svg>Compare</button><button type="button" id="pbExit"><svg class="i"><use href="#i-x"/></svg>Exit</button></div>
+<div class="peek-tag" id="peekTag" hidden>Your photo</div>
+<div class="dropzone" id="dropzone" hidden><div><strong>Drop to rebuild</strong><span>Your photo stays on this device</span></div></div>
+
+<dialog id="share" aria-labelledby="shareT">
+  <div class="about">
+    <button class="icon-x x" type="button" aria-label="Close" onclick="this.closest('dialog').close()"><svg class="i"><use href="#i-x"/></svg></button>
+    <h2 id="shareT">Share this mosaic</h2>
+    <p id="shareNote">The link opens the same image and settings.</p>
+    <div class="word"><input id="shareURL" readonly aria-label="Link to this mosaic"><button class="btn1" id="shareCopy" type="button"><svg class="i"><use href="#i-copy"/></svg>Copy</button></div>
+  </div>
+</dialog>
+<dialog id="keys" aria-labelledby="keysT">
+  <div class="about keys">
+    <button class="icon-x x" type="button" aria-label="Close" onclick="this.closest('dialog').close()"><svg class="i"><use href="#i-x"/></svg></button>
+    <h2 id="keysT">Keys</h2>
+    <dl class="keylist">
+      <dt><kbd>←</kbd><kbd>→</kbd><kbd>↑</kbd><kbd>↓</kbd></dt><dd>Walk from tile to tile while a place is open</dd>
+      <dt><kbd>+</kbd><kbd>−</kbd></dt><dd>Zoom in and out</dd>
+      <dt><kbd>0</kbd></dt><dd>Fit the mosaic to the screen</dd>
+      <dt><kbd>Space</kbd></dt><dd>Hold to see your photo</dd>
+      <dt><kbd>C</kbd></dt><dd>Compare with a sliding line</dd>
+      <dt><kbd>T</kbd></dt><dd>Tour the places</dd>
+      <dt><kbd>P</kbd></dt><dd>Present full screen</dd>
+      <dt><kbd>B</kbd></dt><dd>Build again</dd>
+      <dt><kbd>Esc</kbd></dt><dd>Close what is open</dd>
+      <dt><kbd>?</kbd></dt><dd>This list</dd>
+    </dl>
+  </div>
+</dialog>
+<dialog id="about">
+  <div class="about">
+    <button class="icon-x x" type="button" aria-label="Close" onclick="this.closest('dialog').close()"><svg class="i"><use href="#i-x"/></svg></button>
+    <h2>Your photo, made of Earth</h2>
+    <p>Every square of the mosaic is a real place, photographed from 786 km up by the Sentinel-2 satellites of the European Union's Copernicus programme. The library holds <b id="aboutN">thousands of</b> views of glaciers, deltas, deserts, reefs, volcanoes, cities and fields, each checked for colour and clarity. No tile repeats unless you allow it.</p>
+    <h3>How a mosaic is built</h3>
+    <ol>
+      <li>Your photo is cut into a grid, and each cell is measured as four patches of colour so edges survive.</li>
+      <li>Cells with rare colours choose first, so a lone red sunset still finds red places.</li>
+      <li>Every cell takes the closest unused tile, and tiles from the same scene are kept apart.</li>
+      <li>When you zoom in, each thumbnail is replaced by the full view of the place.</li>
+    </ol>
+    <p class="muted">Press <kbd>?</kbd> at any time for the keys.</p>
+    <h3>The light Sentinel-2 sees</h3>
+    <p>The satellites record 13 bands, from blue light to shortwave infrared beyond what eyes can see. Mixing bands into red, green and blue gives the different looks in the library.</p>
+    <div class="recipes">
+      <div class="recipe"><div class="sw"><i style="background:var(--b4)"></i><i style="background:var(--b3)"></i><i style="background:var(--b2)"></i></div><b>Natural colour</b><span>Red, green and blue, as an astronaut would see it.</span></div>
+      <div class="recipe"><div class="sw"><i style="background:var(--b8)"></i><i style="background:var(--b4)"></i><i style="background:var(--b3)"></i></div><b>Infrared</b><span>Plants reflect near infrared, so vegetation turns red.</span></div>
+      <div class="recipe"><div class="sw"><i style="background:var(--b12)"></i><i style="background:var(--b8a)"></i><i style="background:var(--b4)"></i></div><b>Shortwave infrared</b><span>Rock, sand and minerals separate. Lava and fire glow.</span></div>
+      <div class="recipe"><div class="sw"><i style="background:var(--b12)"></i><i style="background:var(--b11)"></i><i style="background:var(--b4)"></i></div><b>Urban</b><span>Streets and roofs turn violet in dry cities.</span></div>
+    </div>
+    <h3>Coastlines mode</h3>
+    <p>Each tile carries a small map of where its water is. The outline of your image is traced with shorelines whose shape matches the edge, turned and mirrored when that fits better.</p>
+    <p style="color:var(--pencil);font-size:13px">Contains modified Copernicus Sentinel data 2015 to 2026, read from Earth Search on AWS Open Data. Curated tiles come from openly licensed images on Wikimedia Commons, credited on each tile. Your photo is processed in your browser and never uploaded. Copernicus Mosaic is a personal project, not affiliated with the European Union or ESA.</p>
+  </div>
+</dialog>
+
+<script>/*@include src/app.js*/</script>
+</body>
+</html>
